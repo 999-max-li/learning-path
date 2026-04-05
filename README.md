@@ -1,7 +1,7 @@
 # Project: learning-path (Path-1 🚀)
 
 ## 👤 Developer Profile
-- **Name:** Max Li (@999-max-li) 
+- **Name:** Max Li (999-max-li)
 - **Current Age:** 13 (Aspiring Systems Architect)
 - **Location:** Edogawa, Tokyo, JP 🇯🇵
 - **Vision:** Achieving Financial Freedom by age 30 through Computer Science, Core Systems Engineering, and AI.
@@ -23,4 +23,3 @@
 
 ### 💬 To All Mentors & Developers
 > "I recognize my current limitations, but I have the hunger to grow. I will evolve. I will become stronger."
-
